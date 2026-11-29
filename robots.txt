@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://4pixelcraftstudio-rgb.github.io/pixelcraft-studio/sitemap.xml
